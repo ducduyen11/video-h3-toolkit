@@ -1,0 +1,5 @@
+[
+ {"film": "1", "scene": "hello", "try": 1, "kind": "small", "args": "--prompt-file examples/spoken.txt --size 480x864 --frames 107 --seed 1"},
+ {"film": "1", "scene": "hello", "try": 2, "kind": "small", "args": "--prompt-file examples/spoken.txt --size 480x864 --frames 107 --seed 2"},
+ {"film": "1", "scene": "hello", "try": 1, "kind": "hd", "args": "p1-hello-t1-small_00001_.mp4 --size 1088x1920 --model seedvr2_3b_old_int8_convrot.safetensors"}
+]

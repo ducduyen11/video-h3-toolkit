@@ -1,0 +1,16 @@
+{
+  "comfy_root": "comfyui",
+  "comfy_url": "http://127.0.0.1:8188",
+  "ear_python": "ear/venv/Scripts/python.exe",
+  "ear_model": "ear/zipformer-vi",
+  "stranger_programs": [],
+  "engine": {
+    "start": [],
+    "stop": [],
+    "marks": [],
+    "names": [],
+    "card_names": [],
+    "health_url": "",
+    "ask": []
+  }
+}
